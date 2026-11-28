@@ -1,5 +1,11 @@
 # Experimental Adreno 850 detection and driver imports
 
+> This build treats Adreno 850 as a supported Adreno 8xx GPU: Setup and the driver
+> page no longer report it as experimental or unsupported, and nothing gates a
+> session on the GPU model. Keep this guide for the case where the runtime's own
+> Turnip still fails on the device; then the imported A850 community driver is the
+> way back to a working session.
+
 Reports [#342](https://github.com/Droid-Deck/DroidDeck/issues/342) and
 [#723](https://github.com/Droid-Deck/DroidDeck/issues/723) describe Turnip failing
 on Adreno 850, including an SM8975 / Adreno850v2 device reporting
